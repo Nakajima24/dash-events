@@ -1,26 +1,6 @@
 {
-  "updated": "2026-11-23T19:59:47.115133Z",
+  "updated": "2026-11-30T21:03:04.918270Z",
   "events": [
-    {
-      "id": "ddl-winter-2027-priority-registration",
-      "title": "Winter 2027 Priority Registration Opens",
-      "details": "Registration opens by priority group, starting November 9 and continuing through November 23. Find your group's date and time ticket in MyPortal, and register as early as you can.",
-      "category": "deadline",
-      "start": "2026-11-09",
-      "end": "2026-11-23",
-      "location": null,
-      "url": "https://www.deanza.edu/apply-and-register/register/"
-    },
-    {
-      "id": "ddl-fall-2026-thanksgiving-holiday-no-classes-offices-closed",
-      "title": "Fall 2026: Thanksgiving holiday \u2013 no classes; offices closed",
-      "details": "Fall 2026 \u2014 from the academic Dates and Deadlines calendar.",
-      "category": "general",
-      "start": "2026-11-26",
-      "end": null,
-      "location": null,
-      "url": "https://www.deanza.edu/calendar/dates-and-deadlines.html"
-    },
     {
       "id": "ddl-fall-2026-final-exams",
       "title": "Fall 2026: Final exams",
