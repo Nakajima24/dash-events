@@ -1,16 +1,6 @@
 {
-  "updated": "2026-12-07T21:36:55.008316Z",
+  "updated": "2026-12-15T04:47:20.203021Z",
   "events": [
-    {
-      "id": "ddl-fall-2026-final-exams",
-      "title": "Fall 2026: Final exams",
-      "details": "Fall 2026 \u2014 from the academic Dates and Deadlines calendar.",
-      "category": "deadline",
-      "start": "2026-12-07",
-      "end": "2026-12-11",
-      "location": null,
-      "url": "https://www.deanza.edu/calendar/final-exams.html"
-    },
     {
       "id": "ddl-winter-2027-first-day-of-winter-quarter",
       "title": "Winter 2027: First day of winter quarter",
